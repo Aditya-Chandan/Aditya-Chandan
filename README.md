@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hey, I'm Aditya Chandan 
 
-<!--
-**Aditya-Chandan/Aditya-Chandan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an 11th-grade student and an intern and stuent(Pro Level) at Epic Digital Labs, working my way toward becoming an AI Engineer. I love figuring out how software interacts with the physical world, whether that's writing Python scripts, wiring up sensors, or 3D printing mechanical parts.
 
-Here are some ideas to get you started:
+#### What I've Built & Worked On:
+3rd Place at Robothrone: Teamed up with a partner to design and build a servo-controlled robotic hand with help from Epic Digital Lab mentors.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Robotics & IoT (Aavishkar): Built hardware prototypes like an automated vending machine, combining microcontrollers, IoT, and 3D printing.
+
+Python & Computer Vision: Comfortable with Python up to Object-Oriented Programming (OOP), building interactive CLI tools, and exploring the core logic behind Computer Vision.
+
+#### Currently Learning:
+Strengthening my Python fundamentals (data structures, cleaner codes, and error handling)
+
+Diving deeper into Computer Vision syntax and Machine Learning basics
+
+#### Tools & Tech I Use:
+Python.IoT & Microcontrollers.3D Printing.Git & GitHub.VS Code
